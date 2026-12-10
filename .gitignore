@@ -1,0 +1,39 @@
+# Go
+bin/
+dist/
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.out
+go.work
+go.work.sum
+vendor/
+
+# 运行时产生的数据
+bare_root/
+results/
+*.log
+*.db
+*.sqlite
+
+# 配置与密钥
+.env
+.env.*
+config.local.yaml
+*.pem
+*.key
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# 实验数据（大文件外抛）
+experiments/data/
+experiments/outputs/
+benchmarks/data/
+benchmarks/outputs/
